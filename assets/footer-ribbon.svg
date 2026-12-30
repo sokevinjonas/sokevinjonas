@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 104" width="1200" height="104" role="img" aria-labelledby="title">
+  <title id="title">Kevin Jonas Gningnabe SO — Footer</title>
+  <defs>
+    <clipPath id="footClip">
+      <rect x="0" y="0" width="1200" height="104" rx="14"/>
+    </clipPath>
+    <style>
+      .foot-text {
+        font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+        font-size: 12px;
+        font-weight: 600;
+        letter-spacing: 1.4px;
+        fill: #E5C8A6;
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#footClip)">
+    <rect width="1200" height="104" fill="#1B1512"/>
+
+    <!-- Animated Espresso & Bronze Wave Layers -->
+    <path fill="#2C221C" opacity="0.8">
+      <animate attributeName="d" dur="14s" repeatCount="indefinite"
+        values="M0,48 Q300,18 600,46 T1200,40 L1200,104 L0,104 Z;
+                M0,36 Q300,66 600,34 T1200,52 L1200,104 L0,104 Z;
+                M0,48 Q300,18 600,46 T1200,40 L1200,104 L0,104 Z"/>
+    </path>
+
+    <path fill="none" stroke="#C8A986" stroke-opacity="0.45" stroke-width="1.5">
+      <animate attributeName="d" dur="14s" repeatCount="indefinite"
+        values="M0,48 Q300,18 600,46 T1200,40;
+                M0,36 Q300,66 600,34 T1200,52;
+                M0,48 Q300,18 600,46 T1200,40"/>
+    </path>
+
+    <path fill="#3A2C24" opacity="0.55">
+      <animate attributeName="d" dur="19s" repeatCount="indefinite"
+        values="M0,64 Q360,90 720,56 T1200,68 L1200,104 L0,104 Z;
+                M0,56 Q360,34 720,74 T1200,54 L1200,104 L0,104 Z;
+                M0,64 Q360,90 720,56 T1200,68 L1200,104 L0,104 Z"/>
+    </path>
+
+    <text x="600" y="76" text-anchor="middle" class="foot-text">KEVIN JONAS GNINGNABE SO · JUNIOR DATA SCIENTIST / ANALYST · ACCRA / OUAGADOUGOU · REMOTE · KGSLAB.COM</text>
+    <rect x="0.75" y="0.75" width="1198.5" height="102.5" rx="13.5" fill="none" stroke="#C8A986" stroke-opacity="0.28" stroke-width="1.2"/>
+  </g>
+</svg>

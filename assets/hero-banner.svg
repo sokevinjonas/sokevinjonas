@@ -1,0 +1,349 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="1200" height="360" role="img" aria-labelledby="title desc">
+  <title id="title">Kevin Jonas Gningnabe SO — Junior Data Scientist and Analyst</title>
+  <desc id="desc">Animated profile banner aligned with LinkedIn identity: Seeking Work-Study Opportunity as Junior Data Scientist or Analyst, Accra and Remote, Building Couturart, University of Ghana, kgslab.com.</desc>
+  <defs>
+    <clipPath id="frameClip">
+      <rect x="0" y="0" width="1200" height="360" rx="16"/>
+    </clipPath>
+
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2D221C"/>
+      <stop offset="52%" stop-color="#211915"/>
+      <stop offset="100%" stop-color="#17110E"/>
+    </linearGradient>
+
+    <linearGradient id="facetLeft" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#6B5243" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#2A201A" stop-opacity="0.06"/>
+    </linearGradient>
+
+    <linearGradient id="facetRight" x1="100%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#8A6B54" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#1A1310" stop-opacity="0.02"/>
+    </linearGradient>
+
+    <linearGradient id="chartFill" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#D4B591" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#D4B591" stop-opacity="0.0"/>
+    </linearGradient>
+
+    <linearGradient id="sheenGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#D4B591" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#E8CFAF" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#D4B591" stop-opacity="0"/>
+    </linearGradient>
+
+    <filter id="softGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="3.5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <!-- Data packet travel paths in the right-side neural constellation -->
+    <path id="edgeA" d="M 800 84 L 912 62 L 1038 106 L 1138 74"/>
+    <path id="edgeB" d="M 832 192 L 950 156 L 1076 184 L 1148 148"/>
+    <path id="edgeC" d="M 912 62 L 950 156 L 1038 106"/>
+    <path id="edgeD" d="M 786 142 L 912 62 L 1076 184"/>
+    <path id="curvePath" d="M 822 282 C 858 278, 882 260, 916 262 C 950 264, 976 242, 1012 236 C 1046 230, 1078 218, 1124 210"/>
+
+    <style>
+      .eyebrow {
+        font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+        font-size: 11.5px;
+        font-weight: 700;
+        letter-spacing: 1.4px;
+      }
+      .headline {
+        font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+        font-size: 38px;
+        font-weight: 800;
+        letter-spacing: -0.6px;
+        fill: #FAF6F0;
+      }
+      .role-title {
+        font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+        font-size: 22px;
+        font-weight: 700;
+        letter-spacing: -0.2px;
+        fill: #D8B996;
+      }
+      .sub-line {
+        font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+        font-size: 11.5px;
+        font-weight: 600;
+        letter-spacing: 1.5px;
+        fill: #BFAEA0;
+      }
+      .bio-line {
+        font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+        font-size: 14px;
+        font-weight: 500;
+        fill: #E6DDD3;
+      }
+      .pill-text {
+        font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+        font-size: 11.5px;
+        font-weight: 600;
+        fill: #F3ECE4;
+      }
+      .brand {
+        font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+        font-size: 12.5px;
+        font-weight: 700;
+        letter-spacing: 0.8px;
+        fill: #D8B996;
+      }
+      .widget-label {
+        font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+        font-size: 10px;
+        font-weight: 700;
+        letter-spacing: 1.2px;
+        fill: #BFAEA0;
+      }
+
+      /* GSAP-style cubic-bezier staggered reveals (always legible at frame 0) */
+      .anim-1 { animation: slideUp 0.70s cubic-bezier(0.22, 1, 0.36, 1) 0.05s both; }
+      .anim-2 { animation: slideUp 0.75s cubic-bezier(0.22, 1, 0.36, 1) 0.14s both; }
+      .anim-3 { animation: slideUp 0.75s cubic-bezier(0.22, 1, 0.36, 1) 0.24s both; }
+      .anim-4 { animation: slideUp 0.75s cubic-bezier(0.22, 1, 0.36, 1) 0.34s both; }
+      .anim-5 { animation: slideUp 0.75s cubic-bezier(0.22, 1, 0.36, 1) 0.44s both; }
+      .anim-card { animation: fadeIn 0.85s cubic-bezier(0.22, 1, 0.36, 1) 0.18s both; }
+
+      @keyframes slideUp {
+        from { opacity: 0.9; transform: translateY(10px); }
+        to { opacity: 1; transform: translateY(0); }
+      }
+      @keyframes fadeIn {
+        from { opacity: 0.9; }
+        to { opacity: 1; }
+      }
+
+      /* Continuous pulsing availability beacon */
+      .beacon-ring {
+        transform-box: fill-box;
+        transform-origin: center;
+        animation: beaconPulse 2.4s cubic-bezier(0.16, 1, 0.3, 1) infinite;
+      }
+      @keyframes beaconPulse {
+        0% { transform: scale(1); opacity: 0.75; }
+        70% { transform: scale(2.6); opacity: 0; }
+        100% { transform: scale(2.6); opacity: 0; }
+      }
+
+      /* Continuous animated chart line draw loop */
+      .chart-stroke {
+        stroke-dasharray: 380;
+        stroke-dashoffset: 0;
+        animation: drawLine 5s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+      }
+      @keyframes drawLine {
+        0% { stroke-dashoffset: 380; }
+        45% { stroke-dashoffset: 0; }
+        88% { stroke-dashoffset: 0; }
+        100% { stroke-dashoffset: 380; }
+      }
+
+      /* Gentle breathing analytics bars */
+      .bar-1 { transform-box: fill-box; transform-origin: bottom; animation: barBreathe 4.2s ease-in-out infinite; }
+      .bar-2 { transform-box: fill-box; transform-origin: bottom; animation: barBreathe 4.2s ease-in-out 0.6s infinite; }
+      .bar-3 { transform-box: fill-box; transform-origin: bottom; animation: barBreathe 4.2s ease-in-out 1.2s infinite; }
+      .bar-4 { transform-box: fill-box; transform-origin: bottom; animation: barBreathe 4.2s ease-in-out 1.8s infinite; }
+      .bar-5 { transform-box: fill-box; transform-origin: bottom; animation: barBreathe 4.2s ease-in-out 2.4s infinite; }
+      @keyframes barBreathe {
+        0%, 100% { transform: scaleY(1); opacity: 0.55; }
+        50% { transform: scaleY(1.22); opacity: 0.9; }
+      }
+
+      /* Node pulse */
+      .node-pulse {
+        animation: nodeGlow 3.6s ease-in-out infinite;
+      }
+      .node-pulse-delay {
+        animation: nodeGlow 3.6s ease-in-out 1.8s infinite;
+      }
+      @keyframes nodeGlow {
+        0%, 100% { opacity: 0.45; }
+        50% { opacity: 1; }
+      }
+
+      /* Ambient light sheen */
+      .sheen {
+        animation: sweep 7.5s ease-in-out infinite;
+      }
+      @keyframes sweep {
+        0% { transform: translateX(-320px); opacity: 0; }
+        15% { opacity: 1; }
+        55% { transform: translateX(1320px); opacity: 0; }
+        100% { transform: translateX(1320px); opacity: 0; }
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#frameClip)">
+    <!-- Rich Espresso Base -->
+    <rect width="1200" height="360" fill="url(#bgGrad)"/>
+
+    <!-- Architectural Geometric Facets (LinkedIn banner signature) -->
+    <polygon points="0,0 290,0 130,360 0,360" fill="url(#facetLeft)"/>
+    <polygon points="0,0 140,0 0,210" fill="#46342A" opacity="0.28"/>
+    <polygon points="730,0 1200,0 1200,360 890,360" fill="url(#facetRight)"/>
+    <line x1="290" y1="0" x2="130" y2="360" stroke="#C8A986" stroke-opacity="0.16" stroke-width="1"/>
+    <line x1="730" y1="0" x2="890" y2="360" stroke="#C8A986" stroke-opacity="0.12" stroke-width="1"/>
+
+    <!-- Subtle editorial grid lines -->
+    <g stroke="#C8A986" stroke-opacity="0.06" stroke-width="1">
+      <line x1="0" y1="90" x2="1200" y2="90"/>
+      <line x1="0" y1="180" x2="1200" y2="180"/>
+      <line x1="0" y1="270" x2="1200" y2="270"/>
+      <line x1="400" y1="0" x2="400" y2="360"/>
+      <line x1="800" y1="0" x2="800" y2="360"/>
+    </g>
+
+    <!-- Subtle sweeping light sheen -->
+    <rect class="sheen" x="0" y="0" width="260" height="360" fill="url(#sheenGrad)" transform="skewX(-18)"/>
+
+    <!-- RIGHT SIDE: Animated Data Science Constellation & Telemetry Card -->
+    <g class="anim-card">
+      <!-- Constellation Network Edges -->
+      <g stroke="#C8A986" stroke-opacity="0.24" stroke-width="1.2" fill="none">
+        <path d="M 800 84 L 912 62 L 1038 106 L 1138 74"/>
+        <path d="M 832 192 L 950 156 L 1076 184 L 1148 148"/>
+        <path d="M 912 62 L 950 156 L 1038 106"/>
+        <path d="M 786 142 L 912 62 L 1076 184"/>
+        <line x1="786" y1="142" x2="832" y2="192"/>
+        <line x1="1038" y1="106" x2="1148" y2="148"/>
+      </g>
+
+      <!-- Constellation Nodes -->
+      <g fill="#E5C8A6">
+        <circle cx="800" cy="84" r="3.5" class="node-pulse"/>
+        <circle cx="912" cy="62" r="4.5" filter="url(#softGlow)"/>
+        <circle cx="1038" cy="106" r="4" class="node-pulse-delay"/>
+        <circle cx="1138" cy="74" r="3.5" class="node-pulse"/>
+        <circle cx="786" cy="142" r="3" opacity="0.65"/>
+        <circle cx="832" cy="192" r="3.5" class="node-pulse-delay"/>
+        <circle cx="950" cy="156" r="4.5" filter="url(#softGlow)"/>
+        <circle cx="1076" cy="184" r="3.5" class="node-pulse"/>
+        <circle cx="1148" cy="148" r="3" opacity="0.7"/>
+      </g>
+
+      <!-- Continuously Travelling Data Packets (SMIL animateMotion) -->
+      <circle r="3.2" fill="#FAF6F0" filter="url(#softGlow)">
+        <animateMotion dur="4.4s" repeatCount="indefinite" rotate="auto">
+          <mpath href="#edgeA"/>
+        </animateMotion>
+      </circle>
+      <circle r="2.8" fill="#D8B996" filter="url(#softGlow)">
+        <animateMotion dur="5.2s" begin="1.1s" repeatCount="indefinite" rotate="auto">
+          <mpath href="#edgeB"/>
+        </animateMotion>
+      </circle>
+      <circle r="2.6" fill="#34D399" filter="url(#softGlow)">
+        <animateMotion dur="3.6s" begin="0.4s" repeatCount="indefinite" rotate="auto">
+          <mpath href="#edgeC"/>
+        </animateMotion>
+      </circle>
+      <circle r="2.5" fill="#E8CFAF">
+        <animateMotion dur="4.8s" begin="2.0s" repeatCount="indefinite" rotate="auto">
+          <mpath href="#edgeD"/>
+        </animateMotion>
+      </circle>
+
+      <!-- Mini Live Data Analytics Card -->
+      <rect x="804" y="162" width="348" height="142" rx="12" fill="#18120F" fill-opacity="0.88" stroke="#C8A986" stroke-opacity="0.32" stroke-width="1.2"/>
+      <circle cx="822" cy="182" r="3.5" fill="#34D399"/>
+      <text x="834" y="186" class="widget-label">SIGNAL · DATA SCIENCE &amp; ANALYTICS</text>
+      <text x="1136" y="186" text-anchor="end" class="widget-label" style="fill:#D8B996;">LIVE</text>
+      <line x1="820" y1="198" x2="1136" y2="198" stroke="#C8A986" stroke-opacity="0.16" stroke-width="1"/>
+
+      <!-- Subtle Animated Histogram Bars -->
+      <g fill="#C8A986">
+        <rect x="828" y="254" width="16" height="32" rx="3" class="bar-1"/>
+        <rect x="854" y="242" width="16" height="44" rx="3" class="bar-2"/>
+        <rect x="880" y="248" width="16" height="38" rx="3" class="bar-3"/>
+        <rect x="906" y="232" width="16" height="54" rx="3" class="bar-4"/>
+        <rect x="932" y="220" width="16" height="66" rx="3" class="bar-5"/>
+      </g>
+
+      <!-- Predictive Trend Area & Animated Curve -->
+      <path d="M 822 282 C 858 278, 882 260, 916 262 C 950 264, 976 242, 1012 236 C 1046 230, 1078 218, 1124 210 L 1124 286 L 822 286 Z" fill="url(#chartFill)"/>
+      <path d="M 822 282 C 858 278, 882 260, 916 262 C 950 264, 976 242, 1012 236 C 1046 230, 1078 218, 1124 210" fill="none" stroke="#E5C8A6" stroke-width="2.4" stroke-linecap="round" class="chart-stroke"/>
+
+      <!-- Moving Forecast Tracker Dot along the Curve -->
+      <circle r="4.2" fill="#FAF6F0" stroke="#C8A986" stroke-width="2" filter="url(#softGlow)">
+        <animateMotion dur="5s" repeatCount="indefinite">
+          <mpath href="#curvePath"/>
+        </animateMotion>
+      </circle>
+    </g>
+
+    <!-- LEFT SIDE: LinkedIn-Matched Executive Identity -->
+    <!-- Row 1: Availability & Location Pills -->
+    <g class="anim-1">
+      <rect x="48" y="34" width="298" height="30" rx="15" fill="#17110E" stroke="#C8A986" stroke-opacity="0.45" stroke-width="1.2"/>
+      <circle cx="67" cy="49" r="4.5" fill="#34D399" class="beacon-ring"/>
+      <circle cx="67" cy="49" r="4.5" fill="#34D399"/>
+      <text x="82" y="53" class="eyebrow" style="fill:#FAF6F0;">SEEKING WORK-STUDY OPPORTUNITY</text>
+
+      <rect x="358" y="34" width="152" height="30" rx="15" fill="#C8A986" fill-opacity="0.16" stroke="#C8A986" stroke-opacity="0.45" stroke-width="1.2"/>
+      <text x="434" y="53" text-anchor="middle" class="eyebrow" style="fill:#E5C8A6;">ACCRA · REMOTE</text>
+    </g>
+
+    <!-- Row 2: Full Name -->
+    <g class="anim-2">
+      <text x="48" y="122" class="headline">Kevin Jonas Gningnabe SO</text>
+    </g>
+
+    <!-- Row 3: Target Role + LinkedIn Headline -->
+    <g class="anim-3">
+      <text x="48" y="160" class="role-title">Junior Data Scientist / Data Analyst</text>
+      <text x="48" y="190" class="bio-line">Building @Couturart · AI-Powered 10x Developer · Computer Engineering Graduate · University of Ghana</text>
+    </g>
+
+    <!-- Row 4: Sub-discipline Bar -->
+    <g class="anim-4">
+      <line x1="48" y1="214" x2="732" y2="214" stroke="#C8A986" stroke-opacity="0.24" stroke-width="1"/>
+      <text x="48" y="238" class="sub-line">SAAS DEVELOPMENT · FULL-STACK ENGINEERING · DATA SCIENCE · DIGITAL INNOVATION</text>
+    </g>
+
+    <!-- Row 5: Core Stack Pills (LinkedIn stack + Data/Systems stack) -->
+    <g class="anim-5">
+      <rect x="48" y="262" width="76" height="30" rx="7" fill="#17110E" stroke="#C8A986" stroke-opacity="0.38" stroke-width="1"/>
+      <text x="86" y="281" text-anchor="middle" class="pill-text">Python</text>
+
+      <rect x="132" y="262" width="54" height="30" rx="7" fill="#17110E" stroke="#C8A986" stroke-opacity="0.38" stroke-width="1"/>
+      <text x="159" y="281" text-anchor="middle" class="pill-text">SQL</text>
+
+      <rect x="194" y="262" width="102" height="30" rx="7" fill="#17110E" stroke="#C8A986" stroke-opacity="0.38" stroke-width="1"/>
+      <text x="245" y="281" text-anchor="middle" class="pill-text">PostgreSQL</text>
+
+      <rect x="304" y="262" width="76" height="30" rx="7" fill="#17110E" stroke="#C8A986" stroke-opacity="0.38" stroke-width="1"/>
+      <text x="342" y="281" text-anchor="middle" class="pill-text">Pandas</text>
+
+      <rect x="388" y="262" width="82" height="30" rx="7" fill="#17110E" stroke="#C8A986" stroke-opacity="0.38" stroke-width="1"/>
+      <text x="429" y="281" text-anchor="middle" class="pill-text">Angular</text>
+
+      <rect x="478" y="262" width="66" height="30" rx="7" fill="#17110E" stroke="#C8A986" stroke-opacity="0.38" stroke-width="1"/>
+      <text x="511" y="281" text-anchor="middle" class="pill-text">Ionic</text>
+
+      <rect x="552" y="262" width="80" height="30" rx="7" fill="#17110E" stroke="#C8A986" stroke-opacity="0.38" stroke-width="1"/>
+      <text x="592" y="281" text-anchor="middle" class="pill-text">Laravel</text>
+
+      <rect x="640" y="262" width="96" height="30" rx="7" fill="#17110E" stroke="#C8A986" stroke-opacity="0.38" stroke-width="1"/>
+      <text x="688" y="281" text-anchor="middle" class="pill-text">AI Systems</text>
+    </g>
+
+    <!-- Bottom-Right Brand Signature (matches LinkedIn banner) -->
+    <g transform="translate(1042, 326)">
+      <circle cx="8" cy="4" r="6" fill="none" stroke="#D8B996" stroke-width="1.2"/>
+      <ellipse cx="8" cy="4" rx="2.8" ry="6" fill="none" stroke="#D8B996" stroke-width="1"/>
+      <line x1="2" y1="4" x2="14" y2="4" stroke="#D8B996" stroke-width="1"/>
+      <text x="22" y="8" class="brand">kgslab.com</text>
+    </g>
+
+    <!-- Crisp Outer Border -->
+    <rect x="0.75" y="0.75" width="1198.5" height="358.5" rx="15.5" fill="none" stroke="#C8A986" stroke-opacity="0.34" stroke-width="1.5"/>
+  </g>
+</svg>

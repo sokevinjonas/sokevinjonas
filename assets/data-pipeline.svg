@@ -1,0 +1,135 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 246" width="1200" height="246" role="img" aria-labelledby="title desc">
+  <title id="title">From Software Engineering to Data Science Pipeline</title>
+  <desc id="desc">Animated 3-stage bridge showing how Kevin Jonas connects Production Systems, Data Pipelines and NLP Datasets, and Analytics and Applied AI.</desc>
+  <defs>
+    <path id="flow1" d="M 380 132 L 424 132"/>
+    <path id="flow2" d="M 776 132 L 820 132"/>
+    <filter id="orbGlow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="2.8" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <style>
+      .eyebrow {
+        font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+        font-size: 11px;
+        font-weight: 700;
+        letter-spacing: 1.5px;
+        fill: #C8A986;
+      }
+      .card-title {
+        font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+        font-size: 17px;
+        font-weight: 700;
+        fill: #FAF6F0;
+      }
+      .card-sub {
+        font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+        font-size: 12.5px;
+        fill: #D1C3B6;
+      }
+      .tag {
+        font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+        font-size: 11px;
+        font-weight: 600;
+        fill: #E5C8A6;
+      }
+      .num {
+        font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+        font-size: 11px;
+        font-weight: 700;
+        fill: #1A1411;
+      }
+      .dash-flow {
+        stroke-dasharray: 5 5;
+        animation: dashMove 1.4s linear infinite;
+      }
+      @keyframes dashMove {
+        from { stroke-dashoffset: 20; }
+        to { stroke-dashoffset: 0; }
+      }
+      .c1 { animation: cardIn 0.7s cubic-bezier(0.22, 1, 0.36, 1) 0.08s both; }
+      .c2 { animation: cardIn 0.7s cubic-bezier(0.22, 1, 0.36, 1) 0.22s both; }
+      .c3 { animation: cardIn 0.7s cubic-bezier(0.22, 1, 0.36, 1) 0.36s both; }
+      @keyframes cardIn {
+        from { opacity: 0.9; transform: translateY(8px); }
+        to { opacity: 1; transform: translateY(0); }
+      }
+    </style>
+  </defs>
+
+  <!-- Frame -->
+  <rect width="1200" height="246" rx="14" fill="#1B1512" stroke="#C8A986" stroke-opacity="0.28" stroke-width="1.2"/>
+
+  <!-- Top Header -->
+  <circle cx="36" cy="28" r="4" fill="#C8A986"/>
+  <text x="50" y="32" class="eyebrow">ENGINEERING TO DATA SCIENCE — END-TO-END VALUE CHAIN</text>
+
+  <!-- Stage 1 -->
+  <g class="c1">
+    <rect x="28" y="52" width="350" height="166" rx="10" fill="#251D18" stroke="#C8A986" stroke-opacity="0.28" stroke-width="1.2"/>
+    <rect x="46" y="70" width="66" height="22" rx="11" fill="#C8A986"/>
+    <text x="79" y="85" text-anchor="middle" class="num">STEP 01</text>
+    <text x="46" y="118" class="card-title">Production Data Sources</text>
+    <text x="46" y="142" class="card-sub">Relational PostgreSQL schemas, GraphQL/REST</text>
+    <text x="46" y="160" class="card-sub">APIs and offline-first transactional ledgers.</text>
+    <rect x="46" y="178" width="94" height="24" rx="6" fill="#18120F" stroke="#C8A986" stroke-opacity="0.3"/>
+    <text x="93" y="194" text-anchor="middle" class="tag">Couturart</text>
+    <rect x="148" y="178" width="68" height="24" rx="6" fill="#18120F" stroke="#C8A986" stroke-opacity="0.3"/>
+    <text x="182" y="194" text-anchor="middle" class="tag">Ligeo</text>
+    <rect x="224" y="178" width="128" height="24" rx="6" fill="#18120F" stroke="#C8A986" stroke-opacity="0.3"/>
+    <text x="288" y="194" text-anchor="middle" class="tag">Student Savings</text>
+  </g>
+
+  <!-- Connector 1 -->
+  <line x1="380" y1="132" x2="420" y2="132" stroke="#C8A986" stroke-width="1.6" class="dash-flow"/>
+  <polygon points="418,127 426,132 418,137" fill="#C8A986"/>
+  <circle r="3.4" fill="#FAF6F0" filter="url(#orbGlow)">
+    <animateMotion dur="1.8s" repeatCount="indefinite">
+      <mpath href="#flow1"/>
+    </animateMotion>
+  </circle>
+
+  <!-- Stage 2 -->
+  <g class="c2">
+    <rect x="426" y="52" width="350" height="166" rx="10" fill="#251D18" stroke="#C8A986" stroke-opacity="0.28" stroke-width="1.2"/>
+    <rect x="444" y="70" width="66" height="22" rx="11" fill="#C8A986"/>
+    <text x="477" y="85" text-anchor="middle" class="num">STEP 02</text>
+    <text x="444" y="118" class="card-title">Pipelines &amp; Curated Datasets</text>
+    <text x="444" y="142" class="card-sub">Cleaning, double validation, anonymization and</text>
+    <text x="444" y="160" class="card-sub">deterministic train / validation / test exports.</text>
+    <rect x="444" y="178" width="102" height="24" rx="6" fill="#18120F" stroke="#C8A986" stroke-opacity="0.3"/>
+    <text x="495" y="194" text-anchor="middle" class="tag">Langue SAN</text>
+    <rect x="554" y="178" width="98" height="24" rx="6" fill="#18120F" stroke="#C8A986" stroke-opacity="0.3"/>
+    <text x="603" y="194" text-anchor="middle" class="tag">Python/SQL</text>
+    <rect x="660" y="178" width="96" height="24" rx="6" fill="#18120F" stroke="#C8A986" stroke-opacity="0.3"/>
+    <text x="708" y="194" text-anchor="middle" class="tag">NLP Corpus</text>
+  </g>
+
+  <!-- Connector 2 -->
+  <line x1="778" y1="132" x2="818" y2="132" stroke="#C8A986" stroke-width="1.6" class="dash-flow"/>
+  <polygon points="816,127 824,132 816,137" fill="#C8A986"/>
+  <circle r="3.4" fill="#FAF6F0" filter="url(#orbGlow)">
+    <animateMotion dur="1.8s" begin="0.9s" repeatCount="indefinite">
+      <mpath href="#flow2"/>
+    </animateMotion>
+  </circle>
+
+  <!-- Stage 3 -->
+  <g class="c3">
+    <rect x="824" y="52" width="348" height="166" rx="10" fill="#251D18" stroke="#C8A986" stroke-opacity="0.48" stroke-width="1.2"/>
+    <rect x="842" y="70" width="66" height="22" rx="11" fill="#D8B996"/>
+    <text x="875" y="85" text-anchor="middle" class="num">STEP 03</text>
+    <text x="842" y="118" class="card-title">Analytics &amp; Applied AI</text>
+    <text x="842" y="142" class="card-sub">Product KPIs, cohort retention, unit economics,</text>
+    <text x="842" y="160" class="card-sub">benchmarking and multi-agent AI evaluation.</text>
+    <rect x="842" y="178" width="92" height="24" rx="6" fill="#18120F" stroke="#C8A986" stroke-opacity="0.3"/>
+    <text x="888" y="194" text-anchor="middle" class="tag">DevilGate</text>
+    <rect x="942" y="178" width="88" height="24" rx="6" fill="#18120F" stroke="#C8A986" stroke-opacity="0.3"/>
+    <text x="986" y="194" text-anchor="middle" class="tag">RedStage</text>
+    <rect x="1038" y="178" width="114" height="24" rx="6" fill="#18120F" stroke="#C8A986" stroke-opacity="0.3"/>
+    <text x="1095" y="194" text-anchor="middle" class="tag">Data Science</text>
+  </g>
+</svg>
